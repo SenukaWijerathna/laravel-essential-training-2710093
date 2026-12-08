@@ -1,22 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-</head>
-<body>
-    <h1>Homepage</h1>
-    <p>Username: 
-        @if ($name=='John')
-            Johnny
-            
-        @else
-            Stranger {{ $name }}
-        @endif
-    </p>
-    <p>This is the homepage and will have rest of the links</p>
+<x-base>
 
-    
-</body>
-</html>
+<x-slot name="name">John</x-slot>
+
+<x-slot name="content">
+<h1 class="text-4xl font-bold">Home</h1>
+<p class="mt-4 text-lg">Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+    Eaque in saepe ea eius ex recusandae impedit earum! Aperiam quibusdam quos 
+    voluptate quisquam cum saepe incidunt odio delectus! Eius, obcaecati asperiores.</p>
+</x-slot>
+
+</x-base>

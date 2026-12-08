@@ -1,22 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body>
-    <h1>Homepage</h1>
-    <p>Username: 
-        @if ($name=='John')
-            Johnny
-            
-        @else
-            Stranger {{ $name }}
-        @endif
-    </p>
-    <p>This is the homepage and will have rest of the links</p>
-
-    
+  <nav class="bg-gray-100 px-8 py-4 text-gray-700 flex items-center justify-between">
+      <span class="font-bold text-2xl">Brand</span>
+      <span>Hello, @yield('name')</span>
+   </nav>
+   <section class="p-12 mx-auto max-w-6xl text-gray-800">
+    @yield('content')
+   </section>
 </body>
 </html>
