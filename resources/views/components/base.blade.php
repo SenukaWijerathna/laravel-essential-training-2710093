@@ -12,6 +12,7 @@
       <span class="font-bold text-2xl">Brand</span>
       <span>Hello, {{ $name }}</span>
    </nav>
+   <h1 class="text-4xl font-bold">{{ $pageTitle }}</h1>
    <section class="p-12 mx-auto max-w-6xl text-gray-800">
     {{ $content }}
    </section>
